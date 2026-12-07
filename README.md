@@ -17,6 +17,22 @@ There are things that can explain which genes are on top. The first in gene size
 Then i looked at 4 well known genes, BRCA2 had 5,940 pathogenic variants and 64% of them had a high confidence review, most were deletions which usually shift the reading frame and stop the protein working. BRCA1 had 4,484 pathogenic variants. TP53 had 1,400 pathogenic variants, but only 35% were high-confidence, and most were single-letter changes. This fits with TP53's known "hotspot" mutations, which produce a faulty protein rather than none at all. CFTR had 1,754 pathogenic variants, about half of them high-confidence, and most were also single-letter changes.
 
 One limitation is that the number of variants in a gene says nothing about how common each variant is in patients. For example, CFTR has far fewer variants than TTN, but a single CFTR variant, F508del, causes most cases of cystic fibrosis in the UK. The counts are also affected by testing bias, and they include variants that only one lab has called pathogenic, so some may be wrong.
+
+## Gene report tool
+
+`gene_report.py` is an interactive command-line tool. Type any gene name and it prints a short report, then saves it to the `reports/` folder.
+
+Each report shows:
+- the number of pathogenic / likely pathogenic variants
+- how many have a high-confidence review (expert panel or multiple labs agreeing)
+- the top linked conditions
+- the classification breakdown and the most common variant types
+
+`make_gene_data.py` prepares the data file the tool uses (run it once first).
+
+Example: HBB is dominated by beta thalassaemia variants, while sickle cell disease barely appears, because it is caused by essentially one variant (HbS). This shows that a variant count doesn't reflect how common a disease is.
+
+Example reports for CFTR, BRCA1 and HBB are in the `reports/` folder.
 ## Tools
 - Python 3.15
 - pandas 3.1.2

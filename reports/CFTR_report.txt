@@ -1,0 +1,22 @@
+===== CFTR =====
+Pathogenic / likely pathogenic variants: 1,754
+High-confidence review: 843 (48%)
+
+Top linked conditions:
+Cystic fibrosis                                                    2125
+CFTR-related disorder                                              1055
+Bronchiectasis with or without elevated sweat chloride 1            702
+Congenital bilateral aplasia of vas deferens from CFTR mutation     549
+Hereditary pancreatitis                                             353
+
+Classification breakdown:
+Pathogenic                                      836
+Likely pathogenic                               385
+Pathogenic/Likely pathogenic                    257
+Conflicting classifications of pathogenicity    222
+Uncertain significance                           25
+
+Top variant types:
+single nucleotide variant    1040
+Deletion                      469
+Duplication                   134

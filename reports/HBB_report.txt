@@ -1,0 +1,22 @@
+===== HBB =====
+Pathogenic / likely pathogenic variants: 488
+High-confidence review: 174 (36%)
+
+Top linked conditions:
+beta Thalassemia             317
+Beta-thalassemia HBB/LCRB     96
+HBB-related disorder          55
+Beta zero thalassemia         54
+Hemoglobinopathy              53
+
+Classification breakdown:
+Pathogenic                                      276
+Likely pathogenic                                73
+Pathogenic/Likely pathogenic                     52
+Conflicting classifications of pathogenicity     31
+Pathogenic; other                                30
+
+Top variant types:
+single nucleotide variant    266
+Deletion                     138
+Duplication                   53

@@ -1,0 +1,25 @@
+===== BRCA1 =====
+Pathogenic / likely pathogenic variants: 4,484
+High-confidence review: 2,944 (66%)
+
+Top linked conditions:
+PhenotypeList
+Breast-ovarian cancer, familial, susceptibility to, 1    3277
+Hereditary breast ovarian cancer syndrome                2388
+Hereditary cancer-predisposing syndrome                  1987
+Familial cancer of breast                                 331
+BRCA1-related cancer predisposition                       178
+
+Classification breakdown:
+ClinicalSignificance
+Pathogenic                                      3800
+Likely pathogenic                                299
+Pathogenic/Likely pathogenic                     228
+Conflicting classifications of pathogenicity      99
+Uncertain significance                            42
+
+Top variant types:
+Type
+Deletion                     1993
+single nucleotide variant    1171
+Duplication                   652
