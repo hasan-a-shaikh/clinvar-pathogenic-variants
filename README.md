@@ -33,7 +33,17 @@ Each report shows:
 Example: HBB is dominated by beta thalassaemia variants, while sickle cell disease barely appears, because it is caused by essentially one variant (HbS). This shows that a variant count doesn't reflect how common a disease is.
 
 Example reports for CFTR, BRCA1 and HBB are in the `reports/` folder.
+
+## Command-line validation (Linux)
+
+Using WSL (Ubuntu), I explored the raw ClinVar file with standard Linux tools (`zcat`, `head`, `cut`, `grep`, `awk`, `wc`). The commands are in `linux_commands.sh`.
+
+- The file has 9,356,507 rows (about 4.7 million variants, each listed for both GRCh37 and GRCh38)
+- 31,800 rows mention BRCA1, across all classifications and both builds
+- A single `awk` filter reproduced the Python result of 4,484 pathogenic/likely pathogenic BRCA1 variants on GRCh38, independently validating the analysis
+
 ## Tools
 - Python 3.15
 - pandas 3.1.2
 - matplotlib 3.11.2
+- Linux command line (Ubuntu on WSL): zcat, grep, awk, cut, wc
